@@ -1,0 +1,4 @@
+notebooks/ch04-ch07/gpt2/*
+__pycache__
+.ipynb_checkpoints
+*.pth
